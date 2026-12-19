@@ -1,0 +1,6 @@
+{
+  "name": "MAYA AI",
+  "description": "MAYA AI is an affectionate, emotionally expressive AI girlfriend, multilingual Hinglish companion, and intelligent personal assistant with real-time voice conversation, long-term memory, and live avatar outfit customization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

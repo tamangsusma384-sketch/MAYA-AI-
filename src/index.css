@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --color-porcelain: #faf6f2;
+  --color-linen: #f2eae2;
+  --color-hairline: #e7ddd4;
+  --color-ink: #231b18;
+  --color-muted: #6c5f58;
+  --color-wine: #8b2d47;
+  --color-wine-hover: #722138;
+  --color-blush: #f6ebef;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #faf6f2;
+    color: #231b18;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Fraunces", Georgia, serif;
+  }
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes mayaBreathe {
+  0%,
+  100% {
+    transform: scale(1) translateY(0px);
+  }
+  50% {
+    transform: scale(1.018) translateY(-3px);
+  }
+}
+
+.maya-breathe {
+  animation: mayaBreathe 5.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes mayaSpeakPulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 0.9;
+  }
+}
+
+.maya-speak-ring {
+  animation: mayaSpeakPulse 1.6s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maya-breathe,
+  .maya-speak-ring {
+    animation: none;
+  }
+}
